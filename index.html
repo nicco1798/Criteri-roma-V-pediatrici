@@ -1727,13 +1727,14 @@ const NODES = {
    A10: {
     step: "Frequenza del dolore",
     breadcrumb: "Frequenza del dolore in gioni/mese",
-    text: "Il dolore ≥4 giorni/mese da ≥2 mesi e ha un eta superiore di 6 anni?",
+    text: "Il dolore ≥4 giorni/mese da ≥2 mesi?",
     hint: "Frequenza minima del dolore nel IBS e dati in letteratura non includo bambini sotto i 6 anni",
     answers: [
-      { label: "No — il dolore ha una frequenza/ durata inferiore ≥4 giorni/mese da ≥2 mesi o ha meno di 6 anni", next: "DIAG:APS_NOS" },
+      { label: "No — il dolore ha una frequenza/ durata inferiore ≥4 giorni/mese da ≥2 mesi ", next: "FOLLOWUP" },
       { label: "Sì — il dolore ha  frequenza uguale o maggiore di ≥4 giorni/mese da ≥2 mesi", next: "DIAG:IBS" }
     ]
   },
+  
 
   // ─── RAMO B ────────────────────────────────────────────
   B1: {
