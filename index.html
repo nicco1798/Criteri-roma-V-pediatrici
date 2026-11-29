@@ -1901,7 +1901,7 @@ const NODES = {
     hint: null,
     answers: [
       { label: "Sì — gonfiore/distensione predominante e intermittente", next: "DIAG:FAB" },
-      { label: "No — il gonfiore è secondario ad altro disturbo", next: "START" }
+      { label: "No — il gonfiore è secondario ad altro disturbo", next: "RIVALUTASINTOMO" }
     ]
   },
 
@@ -1951,7 +1951,15 @@ const NODES = {
       { label: "↺ Ricomincia dall'inizio", next: "RESTART" }
     ]
   },
-
+RIVALUTASINTOMO: {
+    step: "Rivaluta sintomo predominante",
+    breadcrumb: "",
+    text: "Il sintomo selezionato non è predominante o non soddisfa tutti i criteri della domanda, valutare altro percorso o altra diagnosi",
+    hint: null,
+    answers: [
+      { label: "↺ Ricomincia dall'inizio", next: "RESTART" }
+    ]
+  },
   FOLLOWUP: {
     step: "Follow-up",
     breadcrumb: "",
