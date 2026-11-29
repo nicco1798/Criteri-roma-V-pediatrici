@@ -1689,7 +1689,7 @@ const NODES = {
     text: "Il dolore addominale è correlato alla defecazione (migliora o peggiora con la scarica) OPPURE c'è un cambiamento nelle abitudini intestinali (frequenza o forma delle feci)?",
     hint: "IBS richiede che il dolore sia il sintomo predominante E che sia correlato all'alvo.",
     answers: [
-      { label: "Sì — il dolore è chiaramente correlato alla defecazione o all'alvo", next: "DIAG:IBS" },
+      { label: "Sì — il dolore è chiaramente correlato alla defecazione o all'alvo", next: "A10" },
       { label: "No — il dolore non è correlato all'alvo", next: "A9" }
     ]
   },
@@ -1721,7 +1721,17 @@ const NODES = {
     hint: "APS-NOS esclude il dolore che si verifica SOLO in questi contesti.",
     answers: [
       { label: "No — il dolore NON è esclusivamente legato a pasti/defecazione/ciclo", next: "DIAG:APS_NOS" },
-      { label: "Sì — il dolore si manifesta solo in questi contesti", next: "START" }
+      { label: "Sì — il dolore si manifesta solo in questi contesti", next: "A9" }
+    ]
+  },
+   A10: {
+    step: "Frequenza del dolore",
+    breadcrumb: "Frequenza del dolore in gioni/mese",
+    text: "Il dolore ≥4 giorni/mese da ≥2 mesi e ha un eta superiore di 6 anni?",
+    hint: "Frequenza minima del dolore nel IBS e dati in letteratura non includo bambini sotto i 6 anni",
+    answers: [
+      { label: "No — il dolore ha una frequenza/ durata inferiore ≥4 giorni/mese da ≥2 mesi ho ha meno di 6 anni", next: "DIAG:APS_NOS" },
+      { label: "Sì — il dolore ha  frequenza uguale o maggiore di ≥4 giorni/mese da ≥2 mesi", next: "DIAG:IBS" }
     ]
   },
 
