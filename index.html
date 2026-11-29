@@ -1625,11 +1625,12 @@ const NODES = {
   A3: {
     step: "Dolore QSD",
     breadcrumb: "QSD / biliary",
-    text: "Il dolore al quadrante superiore destro ha TUTTE queste caratteristiche: insorgenza acuta, dura ≥30 minuti, è abbastanza severo da richiedere una valutazione medica urgente?",
+    text: "Il dolore al quadrante superiore destro ha TUTTE queste caratteristiche: insorgenza acuta, dura ≥30 minuti,maggiore di 4giorni/mese è abbastanza severo da richiedere una valutazione medica urgente?",
     hint: "BPS richiede episodi distinti, non un dolore cronico lieve.",
     answers: [
       { label: "Sì — tutte e tre le caratteristiche presenti", next: "A3b" },
       { label: "No — il dolore non è così acuto/episodico", next: "A4b" }
+      
     ]
   },
   A3b: {
@@ -1642,6 +1643,19 @@ const NODES = {
       { label: "Sì — ecografia POSITIVA per calcoli o patologia", next: "STOP_ORGANIC" },
       { label: "Non ancora eseguita — da prescrivere", next: "DIAG:BPS_ECO" }
     ]
+  
+  },
+   A3c: {
+    step: "Esclusione IBS, dispepsia funzionale, emicrania addominale",
+    breadcrumb: "esclusione IBS, dispepsia funzionale, emicrania addominale",
+    text: "Sono stati esclusi IBS, Dispepsia funzionale e emicrania addominale?",
+    hint: null,
+    answers: [
+      { label: "Sì — sono state escluse", next: "A3b" },
+      { label: "No _ non sono state ancora escluse", next: "RIVALUTASINTOMO" }
+     
+    ]
+  
   },
   A4b: {
     step: "Dispepsia",
