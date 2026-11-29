@@ -1886,7 +1886,8 @@ const NODES = {
     hint: null,
     answers: [
       { label: "Sì — almeno 2 criteri di stipsi presenti", next: "DIAG:FC" },
-      { label: "No — non è stitichezza", next: "E3" }
+      { label: "No — non è stitichezza", next: "E4" },
+      { label: "E' un lattante <9 mesi con sforzo evacuativo prolungato e feci morbide?", next:"E5" }
     ]
   },
   E3: {
@@ -1896,7 +1897,7 @@ const NODES = {
     hint: "FDr = diarrea senza dolore significativo. Se c'è dolore associato → IBS-D.",
     answers: [
       { label: "Sì — diarrea frequente indolore", next: "DIAG:FDR" },
-      { label: "No", next: "E4" }
+      { label: "No", next: "FOLLOWUP" }
     ]
   },
   E4: {
@@ -1906,7 +1907,7 @@ const NODES = {
     hint: null,
     answers: [
       { label: "Sì — incontinenza senza ritenzione fecale", next: "DIAG:NRFI" },
-      { label: "No", next: "E5" }
+      { label: "No", next: "E3" }
     ]
   },
   E5: {
